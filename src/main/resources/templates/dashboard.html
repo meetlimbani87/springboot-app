@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+
+<div class="container">
+    <h2>Dashboard</h2>
+
+    <p>Welcome, <strong th:text="${userName}"></strong>!</p>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Name</th>
+            <td th:text="${userName}"></td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td th:text="${userEmail}"></td>
+        </tr>
+    </table>
+
+    <br/>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+</div>
+
+</body>
+</html>
